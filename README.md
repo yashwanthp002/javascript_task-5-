@@ -6,6 +6,7 @@ let merged = [...frontEnd, ...backEnd];
 console.log(merged);
 
 
+
 // Task 2 — Copy Array
 let original = [1,2,3];
 

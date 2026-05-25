@@ -1,2 +1,2 @@
-# javascript_task-5-
+# javascript_task-5
 task 5

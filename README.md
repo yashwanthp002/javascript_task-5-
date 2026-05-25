@@ -34,7 +34,7 @@ function total(a, b, ...rest) {
 }
 
 total(1,2,3,4,5,6,7,8);
- Destructuring Tasks
+ 
 
 
 //  Task 5 — Array Destructuring
